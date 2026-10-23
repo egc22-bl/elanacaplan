@@ -1000,7 +1000,7 @@ body.nav-open .nav-toggle__icon span:last-child {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 18%;
   filter: grayscale(0.25) contrast(1.04) saturate(0.7);
   opacity: 0.88;
 }
